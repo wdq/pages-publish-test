@@ -1,0 +1,8 @@
+# START YOAST BLOCK
+# ---------------------------
+User-agent: *
+Disallow:
+
+Sitemap: https://demo-github.quade.co/sitemap.xml
+# ---------------------------
+# END YOAST BLOCK
